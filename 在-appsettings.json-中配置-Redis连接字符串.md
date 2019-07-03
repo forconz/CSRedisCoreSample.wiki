@@ -1,0 +1,9 @@
+打开 appsettings.json
+
+`"Redis": {`
+    `"Enabled": true,`
+    `"ConnectionStrings": [`
+      `"127.0.0.1:6379,password=foobared123456,defaultDatabase=0,poolsize=50,ssl=false,writeBuffer=10240,prefix=key",`
+      `"127.0.0.1:6379,password=foobared123456,defaultDatabase=1,poolsize=50,ssl=false,writeBuffer=10240,prefix=bot"`
+    `]`
+  `},`
